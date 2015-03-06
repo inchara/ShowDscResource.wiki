@@ -1,4 +1,4 @@
-_Show-DscResource, is an add-on to Powershell ISE, which aids in composing configurations by presenting you with information about all the DSC resources currently residing in your system. This would incur a one time load , that will avoid hassles of querying properties of resources each time. _
+**Show-DscResource, is an add-on to Powershell ISE, which aids in composing configurations by presenting you with information about all the DSC resources currently residing in your system. This would incur a one time load , that will avoid hassles of querying properties of resources each time. **
 
 ### [Click on this link to see a video description](https://www.youtube.com/watch?v=fNJ7ylbD0n4&feature=youtu.be).
 
