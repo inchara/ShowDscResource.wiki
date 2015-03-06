@@ -7,3 +7,4 @@ Copy the folder ShowDscResourceModule onto your system. Execute the following co
     Install-DscResourceAddon
 
 
+## How to use it
