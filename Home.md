@@ -19,5 +19,7 @@ Creating configurations in Powershell can be difficult when you have a wide vari
 ## How to Install
 Copy the folder ShowDscResourceModule onto your system. Execute the following commands in a Powershell ISE window
 
- Import-Module <fullpath>\ShowDscResourceModule
- Install-DscResourceAddon
+    Import-Module <fullpath>\ShowDscResourceModule
+    Install-DscResourceAddon
+
+
