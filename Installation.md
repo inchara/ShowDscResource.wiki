@@ -1,6 +1,8 @@
 
 
-## How to Install
+# How to Install
+
+## From Github
 Copy the folder ShowDscResourceModule onto your system. Execute the following commands in a Powershell ISE window
 
     Import-Module <fullpath>\ShowDscResourceModule
@@ -14,7 +16,7 @@ In that case,you have to run the following commands in a Powershell ISE window. 
     Install-DscResourceAddon
 
 
-** Please allow execution of external scripts or unblock the file once you download it. Or you might get an error that states the dll cannot be added. 
+## Please allow execution of external scripts or unblock the file once you download it. Or you might get an error that states the dll cannot be added. 
 
 * If you run into any issues, please raise an issue in the issues tab, or have a look at other past issues to see if they help.
 
