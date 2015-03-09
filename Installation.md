@@ -6,6 +6,17 @@ Copy the folder ShowDscResourceModule onto your system. Execute the following co
     Import-Module <fullpath>\ShowDscResourceModule
     Install-DscResourceAddon
 
+## From Powershell Gallery
+If you have the latest WMF , you can download this from the powershell gallery (as in the link here - http://www.powershellgallery.com/packages/ShowDscResourceModule/ ) 
+In that case,you have to run the following commands in a Powershell ISE window. The first command is to be run just one time on the system.
+
+    Install-Module -Name ShowDscResourceModule 
+    Install-DscResourceAddon
+
+
+** Please allow execution of external scripts or unblock the file once you download it. Or you might get an error that states the dll cannot be added. 
+
+* If you run into any issues, please raise an issue in the issues tab, or have a look at other past issues to see if they help.
 
 ## How to use it
 
